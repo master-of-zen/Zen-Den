@@ -1,11 +1,11 @@
 """Generate the Plasma SVG parts from the Kvantum palette."""
 
 from pathlib import Path
-from shutil import copyfile
+
+import colors
 
 from kvantum import (
     control_radius,
-    directory,
     fg,
     gold,
     ink,
@@ -19,7 +19,21 @@ from kvantum import (
 )
 
 theme = Path(__file__).resolve().parents[1] / "plasma" / name
-copyfile(directory / (name + ".colors"), theme / "colors")
+# Plasma's transfer chart fills with Qt.lighter(highlightColor, 1.5).
+# Amber gives a saturated #ffc13f fill while apps retain dark selections.
+selection = {
+    "BackgroundNormal": "#d49000",
+    "BackgroundAlternate": gold,
+    "ForegroundNormal": ink,
+    "ForegroundActive": ink,
+    "ForegroundInactive": "#283338",
+    "ForegroundLink": "#003337",
+    "ForegroundVisited": "#30214e",
+    "ForegroundNegative": "#500d12",
+    "ForegroundNeutral": "#412600",
+    "ForegroundPositive": "#06340c",
+}
+(theme / "colors").write_text(colors.render(selection))
 transparent = (ink, 0)
 accent = (gold, 1)
 faint = (soft, 0.39)
@@ -156,13 +170,20 @@ for prefix, side in [
             if state == "hover"
             else ("#e9a13b", 0.18)
             if state == "attention"
-            else (gold, 0.23)
+            else accent
             if state == "progress"
             else transparent
         )
         tasks.frame(key, bg, c, n=9, margin=4, side=side)
 tasks.save()
 tabs.save()
+for axis in ("horizontal", "vertical"):
+    meter = Sheet("widgets/bar_meter_" + axis)
+    meter.frame("bar-inactive", (soft, 0.26), n=2)
+    meter.frame("bar-active", accent, n=2)
+    meter.put("hint-bar-size", rect(6, 6, ink))
+    meter.save()
+
 for f, entries in {
     "viewitem": {
         "normal": None,

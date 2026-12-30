@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="64">
+<g id="bar-inactive-center" transform="translate(0 0)"><rect x="0" y="0" width="12" height="12" rx="0" fill="#c8d0cb" fill-opacity="0.26"/></g>
+<g id="bar-inactive-top" transform="translate(32 0)"><rect x="0" y="0" width="12" height="2" rx="0" fill="#c8d0cb" fill-opacity="0.26"/></g>
+<g id="bar-inactive-bottom" transform="translate(64 0)"><rect x="0" y="0" width="12" height="2" rx="0" fill="#c8d0cb" fill-opacity="0.26"/></g>
+<g id="bar-inactive-left" transform="translate(96 0)"><rect x="0" y="0" width="2" height="12" rx="0" fill="#c8d0cb" fill-opacity="0.26"/></g>
+<g id="bar-inactive-right" transform="translate(128 0)"><rect x="0" y="0" width="2" height="12" rx="0" fill="#c8d0cb" fill-opacity="0.26"/></g>
+<g id="bar-inactive-topleft" transform="translate(160 0)"><g transform="rotate(0 1.0 1.0)"><path d="M0 2V2A2 2 0 0 1 2 0H2V2Z" fill="#c8d0cb" fill-opacity="0.26"/></g></g>
+<g id="bar-inactive-topright" transform="translate(192 0)"><g transform="rotate(90 1.0 1.0)"><path d="M0 2V2A2 2 0 0 1 2 0H2V2Z" fill="#c8d0cb" fill-opacity="0.26"/></g></g>
+<g id="bar-inactive-bottomright" transform="translate(224 0)"><g transform="rotate(180 1.0 1.0)"><path d="M0 2V2A2 2 0 0 1 2 0H2V2Z" fill="#c8d0cb" fill-opacity="0.26"/></g></g>
+<g id="bar-inactive-bottomleft" transform="translate(256 0)"><g transform="rotate(270 1.0 1.0)"><path d="M0 2V2A2 2 0 0 1 2 0H2V2Z" fill="#c8d0cb" fill-opacity="0.26"/></g></g>
+<g id="bar-active-center" transform="translate(288 0)"><rect x="0" y="0" width="12" height="12" rx="0" fill="#f2c14e" fill-opacity="1"/></g>
+<g id="bar-active-top" transform="translate(0 32)"><rect x="0" y="0" width="12" height="2" rx="0" fill="#f2c14e" fill-opacity="1"/></g>
+<g id="bar-active-bottom" transform="translate(32 32)"><rect x="0" y="0" width="12" height="2" rx="0" fill="#f2c14e" fill-opacity="1"/></g>
+<g id="bar-active-left" transform="translate(64 32)"><rect x="0" y="0" width="2" height="12" rx="0" fill="#f2c14e" fill-opacity="1"/></g>
+<g id="bar-active-right" transform="translate(96 32)"><rect x="0" y="0" width="2" height="12" rx="0" fill="#f2c14e" fill-opacity="1"/></g>
+<g id="bar-active-topleft" transform="translate(128 32)"><g transform="rotate(0 1.0 1.0)"><path d="M0 2V2A2 2 0 0 1 2 0H2V2Z" fill="#f2c14e" fill-opacity="1"/></g></g>
+<g id="bar-active-topright" transform="translate(160 32)"><g transform="rotate(90 1.0 1.0)"><path d="M0 2V2A2 2 0 0 1 2 0H2V2Z" fill="#f2c14e" fill-opacity="1"/></g></g>
+<g id="bar-active-bottomright" transform="translate(192 32)"><g transform="rotate(180 1.0 1.0)"><path d="M0 2V2A2 2 0 0 1 2 0H2V2Z" fill="#f2c14e" fill-opacity="1"/></g></g>
+<g id="bar-active-bottomleft" transform="translate(224 32)"><g transform="rotate(270 1.0 1.0)"><path d="M0 2V2A2 2 0 0 1 2 0H2V2Z" fill="#f2c14e" fill-opacity="1"/></g></g>
+<g id="hint-bar-size" transform="translate(256 32)"><rect x="0" y="0" width="6" height="6" rx="0" fill="#0b161c" fill-opacity="1"/></g>
+</svg>

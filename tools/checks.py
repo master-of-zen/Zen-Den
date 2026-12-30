@@ -6,7 +6,7 @@ from pathlib import Path
 from xml.etree import ElementTree
 
 from PyQt6.QtCore import QRectF, QSettings
-from PyQt6.QtGui import QImage, QImageReader, QPainter
+from PyQt6.QtGui import QColor, QImage, QImageReader, QPainter
 from PyQt6.QtSvg import QSvgRenderer
 
 root = Path(__file__).resolve().parents[1]
@@ -83,7 +83,13 @@ assert scheme["General"]["Name"] == name
 meta = json.loads((plasma / "metadata.json").read_text())
 assert meta["KPlugin"]["Id"] == name
 assert meta["KPlugin"]["Name"] == name
-assert (theme / (name + ".colors")).read_bytes() == (plasma / "colors").read_bytes()
+shell = ConfigParser(interpolation=None)
+shell.read(plasma / "colors")
+selection = shell["Colors:Selection"]
+assert shell.sections() == scheme.sections()
+for section in scheme.sections():
+    if section != "Colors:Selection":
+        assert shell[section] == scheme[section], section
 count = 0
 for file in [
     theme / (name + ".svg"),
@@ -178,6 +184,10 @@ check_corners(
     ["field-normal-", "menu-normal-", "view-normal-", "tooltip-normal-"],
 )
 check_corners(plasma / "widgets/tasks.svg", ["hover-", "progress-"])
+for axis in ("horizontal", "vertical"):
+    check_corners(
+        plasma / f"widgets/bar_meter_{axis}.svg", ["bar-active-", "bar-inactive-"]
+    )
 check_corners(plasma / "widgets/lineedit.svg", ["base-"])
 for panel in plasma.rglob("panel-background.svg"):
     check_corners(panel, ["", "thick-", "mask-"])
@@ -229,3 +239,32 @@ for text in ["window.text", "highlight.text"]:
     check(text, [round(v * alpha + 255 * (1 - alpha)) for v in rgb("window")])
 check("highlight.text", rgb("highlight"))
 check("text", rgb("base"))
+
+
+def check_progress(widget, prefixes):
+    svg = QSvgRenderer(str(plasma / "widgets" / (widget + ".svg")))
+    image = QImage(12, 12, QImage.Format.Format_ARGB32_Premultiplied)
+    for prefix in prefixes:
+        image.fill(0)
+        painter = QPainter(image)
+        svg.render(painter, prefix + "-center", QRectF(image.rect()))
+        painter.end()
+        assert image.pixelColor(6, 6) == QColor("#f2c14e"), (widget, prefix)
+
+
+check_progress(
+    "tasks", ["progress", "north-progress", "west-progress", "east-progress"]
+)
+for axis in ("horizontal", "vertical"):
+    check_progress("bar_meter_" + axis, ["bar-active"])
+
+# Match the transfer graph's Qt.lighter(highlightColor, 1.5) and check selected text.
+highlight = QColor(*map(int, selection["BackgroundNormal"].split(",")))
+assert highlight.lighter(150).name() == "#ffc13f"
+for key, value in selection.items():
+    if key.startswith("foreground"):
+        text = tuple(map(int, value.split(",")))
+        assert (luminance(highlight.getRgb()[:3]) + 0.05) / (
+            luminance(text) + 0.05
+        ) >= 4.5, key
+print("Plasma progress colors and selection contrast passed")
