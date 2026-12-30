@@ -1,5 +1,16 @@
 /* Spirit • Zen-Den — ink, slate and first light */
 body.theme-dark {
+  --radius-s: 4px;
+  --radius-m: 6px;
+  --radius-l: 8px;
+  --radius-xl: 8px;
+  --input-radius: var(--radius-s);
+  --button-radius: var(--radius-s);
+  --menu-radius: var(--radius-m);
+  --modal-radius: var(--radius-l);
+  --callout-radius: var(--radius-m);
+  --code-radius: var(--radius-m);
+  --image-radius: var(--radius-s);
   --color-base-00: #060d10;
   --color-base-05: #091217;
   --color-base-10: #0d171c;
@@ -173,6 +184,7 @@ body.theme-dark:not(.is-mobile) .workspace :is(
   position: absolute;
   inset: auto 0 -3px;
   height: 1px;
+  border-radius: 1px;
   background-color: var(--spirit-gold);
 }
 
@@ -189,6 +201,7 @@ body.theme-dark:not(.is-mobile) .workspace :is(
     bottom: 1px;
     width: var(--icon-size);
     height: 1px;
+    border-radius: 1px;
     background-color: var(--spirit-gold);
     pointer-events: none;
   }

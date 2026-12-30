@@ -8,10 +8,10 @@
 <g id="base-hint-left-margin" transform="translate(192 0)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
 <g id="base-right" transform="translate(224 0)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0.24"/></g>
 <g id="base-hint-right-margin" transform="translate(256 0)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
-<g id="base-topleft" transform="translate(288 0)"><g transform="rotate(0 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0.24"/></g></g>
-<g id="base-topright" transform="translate(0 32)"><g transform="rotate(90 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0.24"/></g></g>
-<g id="base-bottomright" transform="translate(32 32)"><g transform="rotate(180 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0.24"/></g></g>
-<g id="base-bottomleft" transform="translate(64 32)"><g transform="rotate(270 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0.24"/></g></g>
+<g id="base-topleft" transform="translate(288 0)"><g transform="rotate(0 2.0 2.0)"><path d="M0 4V4A4 4 0 0 1 4 0H4V4Z" fill="#0b161c" fill-opacity="0.24"/></g></g>
+<g id="base-topright" transform="translate(0 32)"><g transform="rotate(90 2.0 2.0)"><path d="M0 4V4A4 4 0 0 1 4 0H4V4Z" fill="#0b161c" fill-opacity="0.24"/></g></g>
+<g id="base-bottomright" transform="translate(32 32)"><g transform="rotate(180 2.0 2.0)"><path d="M0 4V4A4 4 0 0 1 4 0H4V4Z" fill="#0b161c" fill-opacity="0.24"/></g></g>
+<g id="base-bottomleft" transform="translate(64 32)"><g transform="rotate(270 2.0 2.0)"><path d="M0 4V4A4 4 0 0 1 4 0H4V4Z" fill="#0b161c" fill-opacity="0.24"/></g></g>
 <g id="focus-center" transform="translate(96 32)"><rect x="0" y="0" width="12" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
 <g id="focus-top" transform="translate(128 32)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
 <g id="focus-hint-top-margin" transform="translate(160 32)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>

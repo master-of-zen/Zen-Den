@@ -5,8 +5,8 @@ from configparser import ConfigParser
 from pathlib import Path
 from xml.etree import ElementTree
 
-from PyQt6.QtCore import QSettings
-from PyQt6.QtGui import QImageReader
+from PyQt6.QtCore import QRectF, QSettings
+from PyQt6.QtGui import QImage, QImageReader, QPainter
 from PyQt6.QtSvg import QSvgRenderer
 
 root = Path(__file__).resolve().parents[1]
@@ -149,6 +149,43 @@ for file in [
                 assert key[:-6] + side in ids, (file, key, side)
         count += 1
 print(count, "SVG elements")
+
+
+def check_corners(file, prefixes):
+    """Only the outside vertex should be transparent in each filled tile."""
+    svg = QSvgRenderer(str(file))
+    image = QImage(40, 40, QImage.Format.Format_ARGB32_Premultiplied)
+    corners = {
+        "topleft": (0, 0),
+        "topright": (39, 0),
+        "bottomright": (39, 39),
+        "bottomleft": (0, 39),
+    }
+    for prefix in prefixes:
+        for corner in corners:
+            key = prefix + corner
+            image.fill(0)
+            painter = QPainter(image)
+            svg.render(painter, key, QRectF(image.rect()))
+            painter.end()
+            for vertex, (x, y) in corners.items():
+                transparent = image.pixelColor(x, y).alpha() == 0
+                assert transparent == (corner == vertex), (file, key, vertex)
+
+
+check_corners(
+    theme / (name + ".svg"),
+    ["field-normal-", "menu-normal-", "view-normal-", "tooltip-normal-"],
+)
+check_corners(plasma / "widgets/tasks.svg", ["hover-", "progress-"])
+check_corners(plasma / "widgets/lineedit.svg", ["base-"])
+for panel in plasma.rglob("panel-background.svg"):
+    check_corners(panel, ["", "thick-", "mask-"])
+    check_corners(panel.parent / "tooltip.svg", ["", "mask-"])
+    check_corners(panel.parent.parent / "dialogs/background.svg", ["", "mask-"])
+print("Rounded corners and masks passed")
+
+
 for file in [
     theme / (name + ".kvconfig"),
     theme / (name + ".colors"),

@@ -52,6 +52,8 @@ The account-level install above leaves the system login screen alone. To install
 
 ## Appearance
 
+Controls use a 4 px corner radius, menus use 6 px and larger surfaces use 8 px. The rounded corners on floating panels follow their blur masks. KWin draws the title bar, while applications control the lower corners of their windows. Full-screen artwork stays edge to edge.
+
 The panel fades toward its edges. Gold marks the active task, while a softer line identifies other running tasks. Kickoff, calendar, menus and tooltips use denser shading than windows. The compositor supplies blur where available. The style includes opaque fallbacks.
 
 Tabs, fields, views, buttons and toolbars use underlines. A thicker line and bold label mark the default action when the application defines one.

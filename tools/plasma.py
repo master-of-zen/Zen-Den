@@ -2,7 +2,21 @@
 
 from pathlib import Path
 from shutil import copyfile
-from kvantum import name, directory, fg, ink, gold, soft, rect, path, line
+
+from kvantum import (
+    control_radius,
+    directory,
+    fg,
+    gold,
+    ink,
+    line,
+    menu_radius,
+    name,
+    rect,
+    rounded_corner,
+    soft,
+    surface_radius,
+)
 
 theme = Path(__file__).resolve().parents[1] / "plasma" / name
 copyfile(directory / (name + ".colors"), theme / "colors")
@@ -46,7 +60,7 @@ class Sheet:
         margin=None,
         side="bottom",
         fade=False,
-        rounding=False,
+        radius=control_radius,
     ):
         p = prefix + "-" if prefix else ""
         self.put(p + "center", rect(12, 12, *bg))
@@ -84,11 +98,8 @@ class Sheet:
             ("bottomright", 180),
             ("bottomleft", 270),
         ]:
-            body = rect(n, n, *bg)
-            if fade:
-                body = rect(n, n, "url(#" + p + "corner)")
-            elif rounding:
-                body = path(f"M0 {n} A{n} {n} 0 0 1 {n} 0 V{n}Z", *bg)
+            fill = (f"url(#{p}corner)", 1) if fade else bg
+            body = rounded_corner(n, radius, *fill) if fill[1] else rect(n, n, *fill)
             self.put(
                 p + corner, f'<g transform="rotate({angle} {n / 2} {n / 2})">{body}</g>'
             )
@@ -103,15 +114,21 @@ for folder, opacity in [
     panel = Sheet(folder + "widgets/panel-background")
     for prefix, margin in [("", 4), ("thick", 8)]:
         panel.frame(
-            prefix, (ink, opacity), n=10, margin=margin, fade=opacity < 1, rounding=True
+            prefix,
+            (ink, opacity),
+            n=10,
+            margin=margin,
+            fade=opacity < 1,
+            radius=surface_radius,
         )
-    panel.frame("mask", ("#000000", 1), n=10, rounding=True)
+    panel.frame("mask", ("#000000", 1), n=10, radius=surface_radius)
     panel.save()
     for target in ["dialogs/background", "widgets/background", "widgets/tooltip"]:
         sheet = Sheet(folder + target)
         a = 1 if opacity == 1 else 0.93 if "tooltip" in target else 0.86
-        sheet.frame(bg=(ink, a), n=8, margin=8, rounding=True)
-        sheet.frame("mask", ("#000000", 1), n=8, rounding=True)
+        radius = menu_radius if "tooltip" in target else surface_radius
+        sheet.frame(bg=(ink, a), n=8, margin=8, radius=radius)
+        sheet.frame("mask", ("#000000", 1), n=8, radius=radius)
         if target == "widgets/background":
             sheet.frame("toolbutton-pressed", mark=accent)
         sheet.save()

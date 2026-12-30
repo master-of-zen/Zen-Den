@@ -4,8 +4,8 @@
 <g id="bottom" transform="translate(64 0)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0.8"/></g>
 <g id="left" transform="translate(96 0)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0.8"/></g>
 <g id="right" transform="translate(128 0)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0.8"/></g>
-<g id="topleft" transform="translate(160 0)"><g transform="rotate(0 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0.8"/></g></g>
-<g id="topright" transform="translate(192 0)"><g transform="rotate(90 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0.8"/></g></g>
-<g id="bottomright" transform="translate(224 0)"><g transform="rotate(180 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0.8"/></g></g>
-<g id="bottomleft" transform="translate(256 0)"><g transform="rotate(270 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0.8"/></g></g>
+<g id="topleft" transform="translate(160 0)"><g transform="rotate(0 2.0 2.0)"><path d="M0 4V4A4 4 0 0 1 4 0H4V4Z" fill="#0b161c" fill-opacity="0.8"/></g></g>
+<g id="topright" transform="translate(192 0)"><g transform="rotate(90 2.0 2.0)"><path d="M0 4V4A4 4 0 0 1 4 0H4V4Z" fill="#0b161c" fill-opacity="0.8"/></g></g>
+<g id="bottomright" transform="translate(224 0)"><g transform="rotate(180 2.0 2.0)"><path d="M0 4V4A4 4 0 0 1 4 0H4V4Z" fill="#0b161c" fill-opacity="0.8"/></g></g>
+<g id="bottomleft" transform="translate(256 0)"><g transform="rotate(270 2.0 2.0)"><path d="M0 4V4A4 4 0 0 1 4 0H4V4Z" fill="#0b161c" fill-opacity="0.8"/></g></g>
 </svg>

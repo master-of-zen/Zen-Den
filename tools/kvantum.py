@@ -5,6 +5,7 @@ directory = Path(__file__).resolve().parents[1] / "kvantum" / name
 directory.mkdir(exist_ok=True)
 ink, base, fg, gold, teal = "#0b161c", "#0c181d", "#f4f1e8", "#f2c14e", "#5bd1c2"
 window_opacity = 0.79
+control_radius, menu_radius, surface_radius = 4, 6, 8
 soft, muted, off = "#c8d0cb", "#849693", "#94a49f"
 sel = "#49402b"
 config = []
@@ -164,7 +165,7 @@ widget("DropDownButton", "spin", 2, 1, 1, "indicator.element=arrow-down")
 widget("Tab", "tab", 5, 9, 2, "indicator.element=tab\nindicator.size=12")
 widget("TabFrame", "group", 3, 0, 0)
 widget("ToolboxTab", "tab", 4, 6, 2)
-widget("GenericFrame", "group", 2, 0, 0, interior=False)
+widget("GenericFrame", "view", 4, 0, 0, interior=False)
 widget("GroupBox", "group", 4, 3, 1, "text.bold=true")
 widget("DockTitle", "header", 3, 4, 2, "text.bold=true")
 widget("HeaderSection", "header", 3, 6, 2)
@@ -202,7 +203,13 @@ def line(d, c, w=1.6):
     return f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
 
 
-def tile(id, n, fill, edge=None, under=False):
+def rounded_corner(n, radius, color, alpha=1):
+    """Top-left tile with a radius independent of the frame's stretch margins."""
+    r = min(radius, n)
+    return path(f"M0 {n}V{r}A{r} {r} 0 0 1 {r} 0H{n}V{n}Z", color, alpha)
+
+
+def tile(id, n, fill, edge=None, under=False, radius=control_radius):
     col, alpha = fill
     border, opacity = edge or fill
     add(id, rect(10, 10, col, alpha))
@@ -226,19 +233,20 @@ def tile(id, n, fill, edge=None, under=False):
         ("bottomright", 180),
         ("bottomleft", 270),
     ]:
-        if under:
-            body = rect(n, n, col, alpha)
-            if corner.startswith("bottom"):
-                body += rect(n, t, border, opacity, 0, n - t)
-        else:
-            body = path(f"M0 {n} A{n} {n} 0 0 1 {n} 0 V{n}Z", col, alpha)
-            if edge:
-                body += path(
-                    f"M0 {n} A{n} {n} 0 0 1 {n} 0 V1 A{n - 1} {n - 1} 0 0 0 1 {n}Z",
-                    border,
-                    opacity,
-                )
-            body = f'<g transform="rotate({angle} {n / 2} {n / 2})">{body}</g>'
+        shape = rounded_corner(n, radius, col, alpha)
+        body = f'<g transform="rotate({angle} {n / 2} {n / 2})">{shape}</g>'
+        if under and corner.startswith("bottom"):
+            # Round only the outside end. The join to the middle tile stays flush.
+            cap = t / 2
+            start = min(n, 2 + cap)
+            end = path(
+                f"M{n} {n - t}H{start}a{cap} {cap} 0 0 0 0 {t}H{n}Z",
+                border,
+                opacity,
+            )
+            if corner == "bottomright":
+                end = f'<g transform="translate({n} 0) scale(-1 1)">{end}</g>'
+            body += end
         add(id + "-" + corner, body)
 
 
@@ -247,9 +255,10 @@ quiet = (soft, 0.44)
 warm = (gold, 1)
 for surface in ("window", "dialog"):
     add(surface + "-normal", rect(16, 16, ink, window_opacity))
-tile("menu-normal", 7, (ink, 0.92))
-tile("tooltip-normal", 5, (ink, 0.94))
+tile("menu-normal", 7, (ink, 0.92), radius=menu_radius)
+tile("tooltip-normal", 5, (ink, 0.94), radius=menu_radius)
 tile("group-normal", 4, clear)
+tile("view-normal", 4, (base, 1))
 tile("clear-normal", 2, clear)
 tile("toolbar-normal", 2, clear)
 tile("focus", 2, clear, warm, True)

@@ -108,8 +108,8 @@
 <g id="mask-normal-bottom" transform="translate(192 320)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#000000" fill-opacity="1"/></g>
 <g id="mask-normal-left" transform="translate(224 320)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#000000" fill-opacity="1"/></g>
 <g id="mask-normal-right" transform="translate(256 320)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#000000" fill-opacity="1"/></g>
-<g id="mask-normal-topleft" transform="translate(288 320)"><g transform="rotate(0 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#000000" fill-opacity="1"/></g></g>
-<g id="mask-normal-topright" transform="translate(0 352)"><g transform="rotate(90 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#000000" fill-opacity="1"/></g></g>
-<g id="mask-normal-bottomright" transform="translate(32 352)"><g transform="rotate(180 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#000000" fill-opacity="1"/></g></g>
-<g id="mask-normal-bottomleft" transform="translate(64 352)"><g transform="rotate(270 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#000000" fill-opacity="1"/></g></g>
+<g id="mask-normal-topleft" transform="translate(288 320)"><g transform="rotate(0 2.0 2.0)"><path d="M0 4V4A4 4 0 0 1 4 0H4V4Z" fill="#000000" fill-opacity="1"/></g></g>
+<g id="mask-normal-topright" transform="translate(0 352)"><g transform="rotate(90 2.0 2.0)"><path d="M0 4V4A4 4 0 0 1 4 0H4V4Z" fill="#000000" fill-opacity="1"/></g></g>
+<g id="mask-normal-bottomright" transform="translate(32 352)"><g transform="rotate(180 2.0 2.0)"><path d="M0 4V4A4 4 0 0 1 4 0H4V4Z" fill="#000000" fill-opacity="1"/></g></g>
+<g id="mask-normal-bottomleft" transform="translate(64 352)"><g transform="rotate(270 2.0 2.0)"><path d="M0 4V4A4 4 0 0 1 4 0H4V4Z" fill="#000000" fill-opacity="1"/></g></g>
 </svg>

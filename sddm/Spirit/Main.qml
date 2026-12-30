@@ -12,6 +12,9 @@ Rectangle {
     readonly property color ink: "#0b161c"
     readonly property color cream: "#f4f1e8"
     readonly property color gold: "#f2c14e"
+    readonly property int controlRadius: 4
+    readonly property int menuRadius: 6
+    readonly property int surfaceRadius: 8
     readonly property string face: config.font || "Sans Serif"
     readonly property bool compact: height < 620
     property date now: new Date()
@@ -109,6 +112,12 @@ Rectangle {
         palette.highlight: "#49402b"
         palette.highlightedText: root.gold
         palette.mid: "#47585c"
+        popup.padding: 3
+        popup.background: Rectangle {
+            radius: root.menuRadius
+            color: root.ink
+            border.color: "#47585c"
+        }
         delegate: C.ItemDelegate {
             id: entry
             required property int index
@@ -123,11 +132,12 @@ Rectangle {
             }
             background: Rectangle {
                 color: entry.highlighted ? "#49402b" : root.ink
+                radius: root.controlRadius
             }
         }
         background: Rectangle {
             color: "#c70b161c"
-            radius: 7
+            radius: root.controlRadius
             border.color: choice.hovered || choice.activeFocus ? root.gold : "transparent"
         }
     }
@@ -143,7 +153,7 @@ Rectangle {
         }
         background: Rectangle {
             color: action.down ? "#49402b" : action.hovered || action.activeFocus ? "#ee19282d" : "#c70b161c"
-            radius: 7
+            radius: root.controlRadius
             border.color: action.visualFocus ? root.gold : "transparent"
         }
     }
@@ -159,10 +169,13 @@ Rectangle {
         selectedTextColor: root.gold
         background: Rectangle {
             color: "#800b161c"
+            radius: root.controlRadius
             Rectangle {
                 anchors.bottom: parent.bottom
-                width: parent.width
+                anchors.horizontalCenter: parent.horizontalCenter
+                width: parent.width - root.controlRadius
                 height: field.activeFocus ? 2 : 1
+                radius: height / 2
                 color: field.activeFocus ? root.gold : "#738584"
             }
         }
@@ -196,7 +209,7 @@ Rectangle {
         height: root.compact ? 178 : 236
         anchors.horizontalCenter: parent.horizontalCenter
         y: Math.max(4, Math.min(footer.y - height - 12, Math.round(root.height * 0.56 - height / 2)))
-        radius: 16
+        radius: root.surfaceRadius
         color: "#dc0b161c"
         border.color: "#2ac8d0cb"
         Image {
@@ -244,7 +257,7 @@ Rectangle {
                     popup.x: width - popup.width
                     background: Rectangle {
                         color: users.hovered || users.activeFocus ? "#49402b" : "transparent"
-                        radius: 6
+                        radius: root.controlRadius
                     }
                     onActivated: {
                         user.text = currentText;
@@ -279,7 +292,7 @@ Rectangle {
                         color: submit.hovered || submit.activeFocus ? root.ink : root.gold
                     }
                     background: Rectangle {
-                        radius: 6
+                        radius: root.controlRadius
                         color: submit.hovered || submit.activeFocus ? root.gold : "transparent"
                     }
                     onClicked: root.login()
@@ -339,7 +352,7 @@ Rectangle {
                 focus: true
                 background: Rectangle {
                     color: root.ink
-                    radius: 9
+                    radius: root.menuRadius
                     border.color: "#445459"
                 }
                 contentItem: Column {

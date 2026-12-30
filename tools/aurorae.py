@@ -2,12 +2,25 @@
 
 from pathlib import Path
 
-from kvantum import fg, gold, ink, line, name, off, path, rect, soft, window_opacity
+from kvantum import (
+    control_radius,
+    fg,
+    gold,
+    ink,
+    line,
+    name,
+    off,
+    path,
+    rect,
+    soft,
+    surface_radius,
+    window_opacity,
+)
 
 theme = Path(__file__).resolve().parents[1] / "aurorae" / name
 theme.mkdir(parents=True, exist_ok=True)
 pad = 14
-radius = 9
+radius = surface_radius
 size = 24
 edge = 4
 height = size + 2 * edge
@@ -82,8 +95,8 @@ for button, glyph in glyphs.items():
     for row, inactive in enumerate([False, True]):
         states = {
             "inactive" if inactive else "active": (off if inactive else fg, ""),
-            "hover": (accent, rect(22, 22, accent, 0.13, 1, 1, 7)),
-            "pressed": (ink, rect(22, 22, accent, 1, 1, 1, 7)),
+            "hover": (accent, rect(22, 22, accent, 0.13, 1, 1, control_radius)),
+            "pressed": (ink, rect(22, 22, accent, 1, 1, 1, control_radius)),
             "deactivated": ("#697977", ""),
         }
         for col, (state, (color, back)) in enumerate(states.items()):
