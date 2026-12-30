@@ -1,0 +1,195 @@
+/* Spirit • Zen-Den — ink, slate and first light */
+body.theme-dark {
+  --color-base-00: #060d10;
+  --color-base-05: #091217;
+  --color-base-10: #0d171c;
+  --color-base-20: #050b0e;
+  --color-base-25: #142127;
+  --color-base-30: #293b40;
+  --color-base-35: #364a4e;
+  --color-base-40: #465c60;
+  --color-base-50: #647b7c;
+  --color-base-60: #849693;
+  --color-base-70: #94a49f;
+  --color-base-100: #f4f1e8;
+  --spirit-soft: #c8d0cb;
+  --spirit-gold: #f2c14e;
+  --spirit-teal: #5bd1c2;
+  --color-cyan: var(--spirit-teal);
+  --color-cyan-rgb: 91, 209, 194;
+
+  --accent-h: 42;
+  --accent-s: 86%;
+  --accent-l: 63%;
+  --text-normal: var(--color-base-100);
+  --text-muted: var(--spirit-soft);
+  --text-faint: var(--color-base-70);
+  --text-on-accent: var(--color-base-20);
+  --text-on-accent-inverted: var(--color-base-100);
+  --text-selection: rgba(91, 209, 194, 0.24);
+  --text-highlight-bg: rgba(242, 193, 78, 0.23);
+  --background-primary: var(--color-base-00);
+  --background-primary-alt: var(--color-base-10);
+  --background-secondary: var(--color-base-20);
+  --background-secondary-alt: #04090b;
+  --background-modifier-hover: rgba(148, 164, 159, 0.12);
+  --background-modifier-form-field: var(--color-base-05);
+  --interactive-normal: var(--color-base-25);
+  --interactive-hover: var(--color-base-30);
+  --divider-color: transparent;
+  --tab-outline-width: 0px;
+  --tab-divider-color: transparent;
+  --tab-curve: 0px;
+  --tab-background-hover: transparent;
+  --tab-inner-background-hover: transparent;
+  --tab-background-active: transparent;
+  --tab-inner-background-active: transparent;
+  --status-bar-border-width: 0px;
+  --status-bar-background: transparent;
+  --file-header-border: none;
+  --table-border-color: transparent;
+  --table-header-border-color: transparent;
+  --callout-border-width: 0px;
+  --nav-item-color-active: var(--spirit-gold);
+  --nav-item-weight-active: 600;
+  --tab-text-color-focused-active-current: var(--spirit-gold);
+  --icon-color-active: var(--spirit-gold);
+  --icon-color-hover: #efce83;
+
+  /* Shared by Reading view and Live Preview. */
+  --inline-title-color: var(--text-normal);
+  --inline-title-weight: 650;
+  --h1-color: var(--text-normal);
+  --h2-color: #efce83;
+  --h3-color: var(--spirit-teal);
+  --h4-color: var(--text-normal);
+  --h5-color: var(--spirit-soft);
+  --h6-color: var(--text-faint);
+  --link-color: var(--spirit-teal);
+  --link-external-color: var(--link-color);
+  --link-color-hover: #96e8da;
+  --link-external-color-hover: var(--link-color-hover);
+  --link-unresolved-color: #bcbcec;
+  --link-unresolved-opacity: 1;
+  --tag-color: #efce83;
+  --tag-color-hover: var(--spirit-gold);
+  --tag-background: transparent;
+  --tag-background-hover: transparent;
+  --tag-padding-x: 0px;
+  --tag-padding-y: 0px;
+  --tag-decoration: underline;
+  --tag-decoration-hover: underline;
+  --list-marker-color: var(--spirit-gold);
+  --blockquote-border-color: var(--spirit-gold);
+  --blockquote-color: var(--spirit-soft);
+  --hr-color: var(--color-base-35);
+  --hr-thickness: 1px;
+  --table-header-background: rgba(148, 164, 159, 0.15);
+  --table-header-color: #efce83;
+  --table-row-alt-background: rgba(148, 164, 159, 0.06);
+  --code-background: var(--color-base-10);
+  --code-normal: var(--spirit-soft);
+  --code-comment: var(--color-base-70);
+  --code-keyword: #bcbcec;
+  --code-function: #efce83;
+  --code-string: var(--spirit-teal);
+  --code-value: #ff8b82;
+  --graph-line: var(--color-base-40);
+  --graph-node: var(--spirit-soft);
+  --graph-node-tag: var(--spirit-teal);
+  --graph-node-focused: var(--spirit-gold);
+}
+
+/* Keep popup menus and floating panels opaque. Only clear the workspace. */
+body.theme-dark:not(.is-mobile) {
+  background-color: var(--background-primary);
+  --titlebar-background: transparent;
+  --titlebar-background-focused: transparent;
+  --ribbon-background: transparent;
+  --ribbon-background-collapsed: transparent;
+  --tab-container-background: transparent;
+  --sidebar-tab-container-background: transparent;
+  --file-header-background: transparent;
+  --file-header-background-focused: transparent;
+  --workspace-background-translucent: transparent;
+}
+
+body.theme-dark:not(.is-mobile) .workspace :is(
+  .workspace-split, .workspace-tabs, .workspace-leaf, .workspace-tab-container,
+  .workspace-leaf-content, .view-header, .view-content, .workspace-ribbon,
+  .workspace-sidedock-vault-profile, .markdown-reading-view > .markdown-preview-view
+) {
+  background-color: transparent;
+}
+
+.theme-dark .workspace .workspace-sidedock-vault-profile {
+  border: none;
+}
+
+/* Keep selection changes local to files, preserving other tree controls. */
+.theme-dark .nav-file-title:is(.is-active, .is-selected, :hover) {
+  --nav-item-background-active: transparent;
+  --nav-item-background-selected: transparent;
+  --nav-item-background-hover: transparent;
+}
+
+.theme-dark .nav-folder-title:hover {
+  --nav-item-background-hover: transparent;
+}
+
+/* Leave room for the underline below clipped names. */
+.theme-dark .nav-folder-title:hover .nav-folder-title-content,
+.theme-dark .nav-file-title:is(.is-active, .is-selected, :hover) .nav-file-title-content {
+  padding-bottom: 3px;
+  margin-bottom: -3px;
+}
+
+/* Obsidian moves .selected with both pointer and keyboard navigation. */
+.theme-dark .menu .menu-item.selected:not(.is-label, .is-disabled) {
+  --background-modifier-hover: transparent;
+}
+
+.theme-dark .menu .menu-item.selected:not(.is-label, .is-disabled) > .menu-item-title,
+.theme-dark .workspace-tab-header:is(.is-active, :hover) .workspace-tab-header-inner-title,
+.theme-dark .nav-folder-title:hover .nav-folder-title-content,
+.theme-dark .nav-file-title:is(.is-active, .is-selected, :hover) .nav-file-title-content,
+.theme-dark :is(a.tag, .cm-s-obsidian span.cm-hashtag) {
+  text-decoration: underline var(--spirit-gold) 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-skip-ink: none;
+}
+
+/* Sidebar tabs paint their selection on the outer header. */
+.theme-dark :is(.mod-primary-split, .mod-secondary-split) .workspace-tab-header-container .workspace-tab-header:is(.is-active, :hover) {
+  background-color: transparent;
+}
+
+.theme-dark :is(.mod-primary-split, .mod-secondary-split) .workspace-tab-header:is(.is-active, :hover) .workspace-tab-header-inner-icon {
+  position: relative;
+}
+
+.theme-dark :is(.mod-primary-split, .mod-secondary-split) .workspace-tab-header:is(.is-active, :hover) .workspace-tab-header-inner-icon::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -3px;
+  height: 1px;
+  background-color: var(--spirit-gold);
+}
+
+/* Sidebar tools and the vertical ribbon have no tab header. */
+@media (hover: hover) {
+  .theme-dark :is(.workspace-ribbon, .sidebar-toggle-button, .mod-sidedock .nav-buttons-container, .workspace-sidedock-vault-profile) .clickable-icon:hover {
+    background-color: transparent;
+    position: relative;
+  }
+
+  .theme-dark :is(.workspace-ribbon, .sidebar-toggle-button, .mod-sidedock .nav-buttons-container, .workspace-sidedock-vault-profile) .clickable-icon:hover::after {
+    content: "";
+    position: absolute;
+    bottom: 1px;
+    width: var(--icon-size);
+    height: 1px;
+    background-color: var(--spirit-gold);
+    pointer-events: none;
+  }
+}
