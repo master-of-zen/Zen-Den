@@ -1,0 +1,194 @@
+"""Check the packaged SVGs, color scheme, and contrast without a desktop session."""
+
+import json
+from configparser import ConfigParser
+from pathlib import Path
+from xml.etree import ElementTree
+
+from PyQt6.QtCore import QSettings
+from PyQt6.QtGui import QImageReader
+from PyQt6.QtSvg import QSvgRenderer
+
+root = Path(__file__).resolve().parents[1]
+name = "Spirit"
+theme = root / "kvantum" / name
+plasma = root / "plasma" / name
+aurorae = root / "aurorae" / name
+login = root / "sddm" / name
+wallpaper = root / "wallpapers" / name
+desktop = ConfigParser(interpolation=None)
+desktop.read(aurorae / "metadata.desktop")
+assert desktop["Desktop Entry"]["Name"] == name
+assert desktop["Desktop Entry"]["X-KDE-PluginInfo-Name"] == name
+desktop.read(login / "metadata.desktop")
+greeter = desktop["SddmGreeterTheme"]
+assert greeter["Theme-Id"] == greeter["Name"] == name
+assert greeter["QtVersion"] == "6"
+assert (login / greeter["MainScript"]).is_file()
+assert QImageReader(str(login / greeter["Screenshot"])).canRead()
+settings = ConfigParser(interpolation=None)
+settings.read(login / greeter["ConfigFile"])
+background = login / settings["General"]["background"]
+reader = QImageReader(str(background))
+assert reader.canRead()
+size = reader.size()
+art = wallpaper / "contents/images" / f"{size.width()}x{size.height()}.png"
+assert art.read_bytes() == background.read_bytes()
+splash = root / "look-and-feel" / "org.zenden.spirit"
+startup = json.loads((splash / "metadata.json").read_text())
+assert startup["KPackageStructure"] == "Plasma/LookAndFeel"
+assert startup["KPlugin"]["Id"] == splash.name
+assert startup["KPlugin"]["Name"] == name
+assert QImageReader(str(splash / "contents/previews/splash.png")).canRead()
+scene = splash / "contents/splash"
+assert (scene / "Spirit.png").read_bytes() == art.read_bytes()
+assert (scene / "sunrise.svg").read_bytes() == (login / "sunrise.svg").read_bytes()
+assert (scene / "Splash.qml").is_file()
+assert json.loads((wallpaper / "metadata.json").read_text())["KPlugin"]["Id"] == name
+assert (login / "sunrise.svg").read_bytes() == (
+    root / "icons/spirit-sunrise.svg"
+).read_bytes()
+buttons = {
+    "alldesktops",
+    "appmenu",
+    "close",
+    "help",
+    "keepabove",
+    "keepbelow",
+    "maximize",
+    "minimize",
+    "restore",
+    "shade",
+}
+states = {
+    "active",
+    "inactive",
+    "hover",
+    "hover-inactive",
+    "pressed",
+    "pressed-inactive",
+    "deactivated",
+    "deactivated-inactive",
+}
+metadata = json.loads((aurorae / "metadata.json").read_text())
+assert metadata["KPackageStructure"] == "KWin/Aurorae"
+assert metadata["KPlugin"]["Id"] == metadata["KPlugin"]["Name"] == name
+assert {f.stem for f in aurorae.glob("*.svg")} == buttons | {"decoration"}
+layout = ConfigParser()
+layout.read(aurorae / (name + "rc"))
+scheme = ConfigParser(interpolation=None)
+scheme.read(theme / (name + ".colors"))
+assert scheme["General"]["ColorScheme"] == name
+assert scheme["General"]["Name"] == name
+meta = json.loads((plasma / "metadata.json").read_text())
+assert meta["KPlugin"]["Id"] == name
+assert meta["KPlugin"]["Name"] == name
+assert (theme / (name + ".colors")).read_bytes() == (plasma / "colors").read_bytes()
+count = 0
+for file in [
+    theme / (name + ".svg"),
+    *plasma.rglob("*.svg"),
+    *aurorae.glob("*.svg"),
+    root / "icons/spirit-sunrise.svg",
+]:
+    renderer = QSvgRenderer(str(file))
+    assert renderer.isValid(), file
+    elements = ElementTree.parse(file).getroot()
+    ids = [e.attrib["id"] for e in elements.iter() if "id" in e.attrib]
+    assert len(ids) == len(set(ids)), file
+    is_button = file.parent == aurorae and file.stem in buttons
+    if is_button:
+        assert set(ids) == {state + "-center" for state in states}, file
+    elif file.parent == aurorae:
+        for prefix in ("decoration", "decoration-inactive", "mask"):
+            assert prefix + "-center" in ids, prefix
+            top = renderer.boundsOnElement(prefix + "-top")
+            assert top.height() == sum(
+                layout.getint("Layout", k)
+                for k in (
+                    "PaddingTop",
+                    "TitleEdgeTop",
+                    "TitleHeight",
+                    "TitleEdgeBottom",
+                )
+            ), prefix
+            # No divider or focus mark should touch the bottom of the title bar.
+            for side in ("top", "topleft", "topright"):
+                group = elements.find(f"./*[@id='{prefix}-{side}']")
+                for bar in group.findall("{*}rect"):
+                    if float(bar.get("height")) <= 2:
+                        assert (
+                            float(bar.get("y")) + float(bar.get("height"))
+                            < top.height()
+                        ), (prefix, side)
+    for e in elements:
+        if "id" not in e.attrib:
+            continue
+        key = e.attrib["id"]
+        assert (
+            renderer.elementExists(key) and renderer.boundsOnElement(key).isValid()
+        ), (file, key)
+        if is_button:
+            bounds = renderer.boundsOnElement(key)
+            assert bounds.width() == layout.getint("Layout", "ButtonWidth"), (file, key)
+            assert bounds.height() == layout.getint("Layout", "ButtonHeight"), (
+                file,
+                key,
+            )
+        elif key == "center" or key.endswith("-center"):
+            for side in (
+                "top",
+                "bottom",
+                "left",
+                "right",
+                "topleft",
+                "topright",
+                "bottomleft",
+                "bottomright",
+            ):
+                assert key[:-6] + side in ids, (file, key, side)
+        count += 1
+print(count, "SVG elements")
+for file in [
+    theme / (name + ".kvconfig"),
+    theme / (name + ".colors"),
+    plasma / "plasmarc",
+    aurorae / (name + "rc"),
+]:
+    config = ConfigParser(interpolation=None, strict=True)
+    with file.open() as stream:
+        config.read_file(stream)
+    s = QSettings(str(file), QSettings.Format.IniFormat)
+    assert s.allKeys() and s.status() == QSettings.Status.NoError
+    if file == theme / (name + ".kvconfig"):
+        colors = config["GeneralColors"]
+
+
+def luminance(c):
+    values = [b / 255 for b in c]
+    return sum(
+        w * (a / 12.92 if a <= 0.04045 else ((a + 0.055) / 1.055) ** 2.4)
+        for a, w in zip(values, [0.2126, 0.7152, 0.0722])
+    )
+
+
+def rgb(key):
+    return bytes.fromhex(colors[key + ".color"].lstrip("#"))
+
+
+def check(text, bg):
+    ratio = (luminance(rgb(text)) + 0.05) / (luminance(bg) + 0.05)
+    print(text, "over", bytes(bg).hex(), round(ratio, 2))
+    assert ratio >= 4.5
+
+
+for text in ["window.text", "highlight.text"]:
+    check(text, rgb("window"))
+    # Worst case for the windows, a solid white background.
+    window = ElementTree.parse(theme / (name + ".svg")).find(
+        ".//*[@id='window-normal']"
+    )[0]
+    alpha = float(window.attrib["fill-opacity"])
+    check(text, [round(v * alpha + 255 * (1 - alpha)) for v in rgb("window")])
+check("highlight.text", rgb("highlight"))
+check("text", rgb("base"))

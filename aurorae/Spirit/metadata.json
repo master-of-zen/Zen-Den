@@ -1,0 +1,13 @@
+{
+  "KPackageStructure": "KWin/Aurorae",
+  "KPlugin": {
+    "Id": "Spirit",
+    "Name": "Spirit",
+    "Description": "Translucent ink-slate title bars with cream controls and a gold focus mark",
+    "Authors": [{"Name": "Zen-Den"}],
+    "Category": "Plasma 6 Window Decorations",
+    "ServiceTypes": ["KWin/Aurorae"],
+    "Version": "1.0.0",
+    "License": "GPL-3.0"
+  }
+}

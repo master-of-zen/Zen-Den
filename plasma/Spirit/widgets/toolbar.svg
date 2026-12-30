@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="32">
+<g id="center" transform="translate(0 0)"><rect x="0" y="0" width="12" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="top" transform="translate(32 0)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="bottom" transform="translate(64 0)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="left" transform="translate(96 0)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="right" transform="translate(128 0)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="topleft" transform="translate(160 0)"><g transform="rotate(0 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="topright" transform="translate(192 0)"><g transform="rotate(90 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="bottomright" transform="translate(224 0)"><g transform="rotate(180 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="bottomleft" transform="translate(256 0)"><g transform="rotate(270 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+</svg>

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="384">
+<g id="normal-center" transform="translate(0 0)"><rect x="0" y="0" width="12" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="normal-top" transform="translate(32 0)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="normal-hint-top-margin" transform="translate(64 0)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="normal-bottom" transform="translate(96 0)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/><rect x="0" y="3" width="12" height="1" rx="0" fill="#c8d0cb" fill-opacity="0.39"/></g>
+<g id="normal-hint-bottom-margin" transform="translate(128 0)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="normal-left" transform="translate(160 0)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="normal-hint-left-margin" transform="translate(192 0)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="normal-right" transform="translate(224 0)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="normal-hint-right-margin" transform="translate(256 0)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="normal-topleft" transform="translate(288 0)"><g transform="rotate(0 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="normal-topright" transform="translate(0 32)"><g transform="rotate(90 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="normal-bottomright" transform="translate(32 32)"><g transform="rotate(180 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="normal-bottomleft" transform="translate(64 32)"><g transform="rotate(270 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="hover-center" transform="translate(96 32)"><rect x="0" y="0" width="12" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="hover-top" transform="translate(128 32)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="hover-hint-top-margin" transform="translate(160 32)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="hover-bottom" transform="translate(192 32)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/><rect x="0" y="3" width="12" height="1" rx="0" fill="#f2c14e" fill-opacity="0.72"/></g>
+<g id="hover-hint-bottom-margin" transform="translate(224 32)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="hover-left" transform="translate(256 32)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="hover-hint-left-margin" transform="translate(288 32)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="hover-right" transform="translate(0 64)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="hover-hint-right-margin" transform="translate(32 64)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="hover-topleft" transform="translate(64 64)"><g transform="rotate(0 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="hover-topright" transform="translate(96 64)"><g transform="rotate(90 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="hover-bottomright" transform="translate(128 64)"><g transform="rotate(180 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="hover-bottomleft" transform="translate(160 64)"><g transform="rotate(270 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="focus-center" transform="translate(192 64)"><rect x="0" y="0" width="12" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="focus-top" transform="translate(224 64)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="focus-hint-top-margin" transform="translate(256 64)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="focus-bottom" transform="translate(288 64)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/><rect x="0" y="2" width="12" height="2" rx="0" fill="#f2c14e" fill-opacity="1"/></g>
+<g id="focus-hint-bottom-margin" transform="translate(0 96)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="focus-left" transform="translate(32 96)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="focus-hint-left-margin" transform="translate(64 96)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="focus-right" transform="translate(96 96)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="focus-hint-right-margin" transform="translate(128 96)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="focus-topleft" transform="translate(160 96)"><g transform="rotate(0 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="focus-topright" transform="translate(192 96)"><g transform="rotate(90 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="focus-bottomright" transform="translate(224 96)"><g transform="rotate(180 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="focus-bottomleft" transform="translate(256 96)"><g transform="rotate(270 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="pressed-center" transform="translate(288 96)"><rect x="0" y="0" width="12" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="pressed-top" transform="translate(0 128)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="pressed-hint-top-margin" transform="translate(32 128)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="pressed-bottom" transform="translate(64 128)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/><rect x="0" y="2" width="12" height="2" rx="0" fill="#f2c14e" fill-opacity="1"/></g>
+<g id="pressed-hint-bottom-margin" transform="translate(96 128)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="pressed-left" transform="translate(128 128)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="pressed-hint-left-margin" transform="translate(160 128)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="pressed-right" transform="translate(192 128)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="pressed-hint-right-margin" transform="translate(224 128)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="pressed-topleft" transform="translate(256 128)"><g transform="rotate(0 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="pressed-topright" transform="translate(288 128)"><g transform="rotate(90 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="pressed-bottomright" transform="translate(0 160)"><g transform="rotate(180 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="pressed-bottomleft" transform="translate(32 160)"><g transform="rotate(270 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="toolbutton-hover-center" transform="translate(64 160)"><rect x="0" y="0" width="12" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="toolbutton-hover-top" transform="translate(96 160)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="toolbutton-hover-hint-top-margin" transform="translate(128 160)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="toolbutton-hover-bottom" transform="translate(160 160)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/><rect x="0" y="3" width="12" height="1" rx="0" fill="#f2c14e" fill-opacity="0.72"/></g>
+<g id="toolbutton-hover-hint-bottom-margin" transform="translate(192 160)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="toolbutton-hover-left" transform="translate(224 160)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="toolbutton-hover-hint-left-margin" transform="translate(256 160)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="toolbutton-hover-right" transform="translate(288 160)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="toolbutton-hover-hint-right-margin" transform="translate(0 192)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="toolbutton-hover-topleft" transform="translate(32 192)"><g transform="rotate(0 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="toolbutton-hover-topright" transform="translate(64 192)"><g transform="rotate(90 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="toolbutton-hover-bottomright" transform="translate(96 192)"><g transform="rotate(180 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="toolbutton-hover-bottomleft" transform="translate(128 192)"><g transform="rotate(270 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="toolbutton-focus-center" transform="translate(160 192)"><rect x="0" y="0" width="12" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="toolbutton-focus-top" transform="translate(192 192)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="toolbutton-focus-hint-top-margin" transform="translate(224 192)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="toolbutton-focus-bottom" transform="translate(256 192)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/><rect x="0" y="2" width="12" height="2" rx="0" fill="#f2c14e" fill-opacity="1"/></g>
+<g id="toolbutton-focus-hint-bottom-margin" transform="translate(288 192)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="toolbutton-focus-left" transform="translate(0 224)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="toolbutton-focus-hint-left-margin" transform="translate(32 224)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="toolbutton-focus-right" transform="translate(64 224)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="toolbutton-focus-hint-right-margin" transform="translate(96 224)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="toolbutton-focus-topleft" transform="translate(128 224)"><g transform="rotate(0 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="toolbutton-focus-topright" transform="translate(160 224)"><g transform="rotate(90 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="toolbutton-focus-bottomright" transform="translate(192 224)"><g transform="rotate(180 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="toolbutton-focus-bottomleft" transform="translate(224 224)"><g transform="rotate(270 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="toolbutton-pressed-center" transform="translate(256 224)"><rect x="0" y="0" width="12" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="toolbutton-pressed-top" transform="translate(288 224)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="toolbutton-pressed-hint-top-margin" transform="translate(0 256)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="toolbutton-pressed-bottom" transform="translate(32 256)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/><rect x="0" y="2" width="12" height="2" rx="0" fill="#f2c14e" fill-opacity="1"/></g>
+<g id="toolbutton-pressed-hint-bottom-margin" transform="translate(64 256)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="toolbutton-pressed-left" transform="translate(96 256)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="toolbutton-pressed-hint-left-margin" transform="translate(128 256)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="toolbutton-pressed-right" transform="translate(160 256)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="toolbutton-pressed-hint-right-margin" transform="translate(192 256)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="toolbutton-pressed-topleft" transform="translate(224 256)"><g transform="rotate(0 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="toolbutton-pressed-topright" transform="translate(256 256)"><g transform="rotate(90 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="toolbutton-pressed-bottomright" transform="translate(288 256)"><g transform="rotate(180 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="toolbutton-pressed-bottomleft" transform="translate(0 288)"><g transform="rotate(270 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="shadow-center" transform="translate(32 288)"><rect x="0" y="0" width="12" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="shadow-top" transform="translate(64 288)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="shadow-hint-top-margin" transform="translate(96 288)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="shadow-bottom" transform="translate(128 288)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="shadow-hint-bottom-margin" transform="translate(160 288)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="shadow-left" transform="translate(192 288)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="shadow-hint-left-margin" transform="translate(224 288)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="shadow-right" transform="translate(256 288)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="shadow-hint-right-margin" transform="translate(288 288)"><rect x="0" y="0" width="5" height="5" rx="0" fill="#ff00ff" fill-opacity="1"/></g>
+<g id="shadow-topleft" transform="translate(0 320)"><g transform="rotate(0 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="shadow-topright" transform="translate(32 320)"><g transform="rotate(90 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="shadow-bottomright" transform="translate(64 320)"><g transform="rotate(180 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="shadow-bottomleft" transform="translate(96 320)"><g transform="rotate(270 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="mask-normal-center" transform="translate(128 320)"><rect x="0" y="0" width="12" height="12" rx="0" fill="#000000" fill-opacity="1"/></g>
+<g id="mask-normal-top" transform="translate(160 320)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#000000" fill-opacity="1"/></g>
+<g id="mask-normal-bottom" transform="translate(192 320)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#000000" fill-opacity="1"/></g>
+<g id="mask-normal-left" transform="translate(224 320)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#000000" fill-opacity="1"/></g>
+<g id="mask-normal-right" transform="translate(256 320)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#000000" fill-opacity="1"/></g>
+<g id="mask-normal-topleft" transform="translate(288 320)"><g transform="rotate(0 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#000000" fill-opacity="1"/></g></g>
+<g id="mask-normal-topright" transform="translate(0 352)"><g transform="rotate(90 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#000000" fill-opacity="1"/></g></g>
+<g id="mask-normal-bottomright" transform="translate(32 352)"><g transform="rotate(180 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#000000" fill-opacity="1"/></g></g>
+<g id="mask-normal-bottomleft" transform="translate(64 352)"><g transform="rotate(270 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#000000" fill-opacity="1"/></g></g>
+</svg>

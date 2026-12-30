@@ -1,0 +1,11 @@
+{
+  "KPlugin": {
+    "Id": "Spirit",
+    "Name": "Spirit",
+    "Description": "Ink-slate shading, cream lettering and fine gold underlines for Plasma",
+    "Authors": [{"Name": "Zen-Den"}],
+    "Version": "1.0.0",
+    "License": "GPL-3.0"
+  },
+  "X-Plasma-API": "5.0"
+}

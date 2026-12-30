@@ -1,0 +1,6 @@
+# Local configuration backups and design studies with desktop-specific assets
+/private/
+/build/
+/packages/
+__pycache__/
+*.pyc

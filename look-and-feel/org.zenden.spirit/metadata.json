@@ -1,0 +1,12 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Id": "org.zenden.spirit",
+    "Name": "Spirit",
+    "Description": "A gold sunrise over the twilight lake during Plasma startup",
+    "Authors": [{"Name": "Zen-Den"}],
+    "License": "GPL-3.0",
+    "Version": "1.0.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

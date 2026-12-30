@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="96">
+<g id="sunken-center" transform="translate(0 0)"><rect x="0" y="0" width="12" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="sunken-top" transform="translate(32 0)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="sunken-bottom" transform="translate(64 0)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="sunken-left" transform="translate(96 0)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="sunken-right" transform="translate(128 0)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="sunken-topleft" transform="translate(160 0)"><g transform="rotate(0 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="sunken-topright" transform="translate(192 0)"><g transform="rotate(90 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="sunken-bottomright" transform="translate(224 0)"><g transform="rotate(180 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="sunken-bottomleft" transform="translate(256 0)"><g transform="rotate(270 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="plain-center" transform="translate(288 0)"><rect x="0" y="0" width="12" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="plain-top" transform="translate(0 32)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="plain-bottom" transform="translate(32 32)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="plain-left" transform="translate(64 32)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="plain-right" transform="translate(96 32)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="plain-topleft" transform="translate(128 32)"><g transform="rotate(0 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="plain-topright" transform="translate(160 32)"><g transform="rotate(90 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="plain-bottomright" transform="translate(192 32)"><g transform="rotate(180 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="plain-bottomleft" transform="translate(224 32)"><g transform="rotate(270 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="raised-center" transform="translate(256 32)"><rect x="0" y="0" width="12" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="raised-top" transform="translate(288 32)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="raised-bottom" transform="translate(0 64)"><rect x="0" y="0" width="12" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="raised-left" transform="translate(32 64)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="raised-right" transform="translate(64 64)"><rect x="0" y="0" width="4" height="12" rx="0" fill="#0b161c" fill-opacity="0"/></g>
+<g id="raised-topleft" transform="translate(96 64)"><g transform="rotate(0 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="raised-topright" transform="translate(128 64)"><g transform="rotate(90 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="raised-bottomright" transform="translate(160 64)"><g transform="rotate(180 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+<g id="raised-bottomleft" transform="translate(192 64)"><g transform="rotate(270 2.0 2.0)"><rect x="0" y="0" width="4" height="4" rx="0" fill="#0b161c" fill-opacity="0"/></g></g>
+</svg>

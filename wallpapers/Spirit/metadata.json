@@ -1,0 +1,10 @@
+{
+  "KPlugin": {
+    "Id": "Spirit",
+    "Name": "Spirit",
+    "Description": "Twilight over a mountain lake",
+    "Authors": [{"Name": "Zen-Den"}],
+    "License": "GPL-3.0",
+    "Version": "1.0.0"
+  }
+}
